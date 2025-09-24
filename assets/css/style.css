@@ -1,0 +1,198 @@
+*{
+	padding:0;
+	margin:0;
+	box-sizing:border-box;
+}
+
+body{
+	 font-family: "PT Sans", sans-serif;
+}
+.hero-section{
+	padding:60px 0 110px;
+	background-color:#fcdb00;
+}
+
+.hero-section .navbar-default{
+	background:none;
+	border:none;
+	margin-bottom:70px;
+}
+
+
+.hero-section .navbar-right li{
+	margin-left:40px;
+}
+
+.hero-section .navbar-right li a{
+	color:#010101;
+	font-size:22px;
+	font-weight:700;
+	padding:10px;
+	text-transform:capitalize;
+	margin-top:20px;
+}
+.inspire{
+	margin-top:75px;
+}
+
+.hero-section .ipad{
+	margin-left:80px;
+}
+
+.hero-section .icon-list li{
+	display:inline-block;
+	margin-left:25px;
+}
+
+.hero-section .icon-list li i{
+	color:#010101;
+}
+.hero-section .inspire p{
+	color:#555555;
+	font-size:16px;
+	font-weight:400;
+	margin-bottom:40px;
+}
+
+.features{
+	
+	padding:120px 0 160px;
+}
+.features .thumbnail-info h3{
+	color:#010101;
+	font-size:22px;
+	font-weight:700;
+	margin-bottom:20px;
+	margin-top:0;
+}
+
+.features .thumbnail-info p{
+	color:#898989;
+	font-size:16px;
+	font-weight:400;
+	margin-bottom:90px;
+}
+
+.features .features-heading{
+	margin-bottom:90px;
+}
+
+
+footer{
+	background-color:#010101;
+	padding:95px 0 170px;
+}
+
+footer .footer-heading h2{
+	color:#fcdb00;
+	
+}
+
+footer .footer-heading p{
+	color:#898989;
+	font-size:20px;
+	font-weight:400;
+	margin-bottom:40px;
+}
+
+footer .contact-form {
+margin-bottom:70px;
+}
+
+footer .contact-form .submit{
+	background-color:#fcdb00;
+	text-transform:uppercase;
+	font-size:16px;
+	font-weight:700;
+	color:#010101;
+	transition:all 0.3s linear;
+	margin-bottom:75px;
+}
+
+footer .contact-form .submit:hover{
+	background-color:#010101;
+	color:#fcdb00;
+}
+footer .social-list li{
+	display:inline-block;
+	margin:0 20px;
+}
+
+footer .social-list a i{
+	color:#fcdb00;
+}
+
+footer .social-list{
+	margin-bottom:130px;
+}
+
+footer .footer-list li, footer .footer-list li a{
+	color:#fff;
+	font-size:16px;
+	text-transform:capitalize;
+}
+
+
+@media all and (max-width:768px){
+	
+	.hero-section{
+		padding:50px 0;
+	}
+	.navbar-collapse {
+		border:none;
+	}
+	.navbar-default .navbar-toggle{
+		border:none;
+	}
+	
+	.navbar-default .navbar-toggle:hover{
+		background-color:transparent;
+	}
+	
+	.hero-section .inspire h2, .hero-section .inspire h3, .hero-section .inspire p, .hero-section .inspire .icon-list{
+		text-align:center;
+	}
+	
+	.hero-section .inspire .icon-list{
+		margin-bottom:40px;
+	}
+	
+	.hero-section .ipad{
+		margin-left:40px;
+	}
+	
+	
+	/* ............... hero section end.................. */
+	
+	.features-section{
+		padding:50px;
+	}
+	.features-section .features-heading h3{
+		margin-bottom:40px;
+	}
+	.features-section .features-thumbnail{
+		margin-bottom:40px;
+	}
+	
+	/* .....................features section end........................ */
+	
+	footer{
+		padding:50px;
+	}
+	
+	footer .contact-form{
+		margin-bottom:20px;
+	}
+	footer .m-button{
+		
+		text-align:center;
+	}
+
+	footer .social-list{
+		margin-bottom:60px;
+	}
+	footer .social-list li{
+		margin-right:20px;
+	}
+	
+}
